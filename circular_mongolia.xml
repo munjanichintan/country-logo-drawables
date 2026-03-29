@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group>
+        <clip-path android:pathData="M0,0h24v24h-24z"/>
+        <path
+            android:fillColor="#0052b4"
+            android:pathData="M12,24C13.468,24 14.874,23.736 16.174,23.254L16.696,12L16.174,0.746C14.874,0.264 13.468,0 12,0C10.533,0 9.126,0.264 7.826,0.746L7.305,12L7.826,23.254C9.126,23.736 10.533,24 12,24Z"/>
+        <path
+            android:fillColor="#a2001d"
+            android:pathData="M0,12C0,17.16 3.257,21.558 7.826,23.254V0.746C3.257,2.442 0,6.84 0,12Z"/>
+        <path
+            android:fillColor="#a2001d"
+            android:pathData="M16.174,0.746V23.254C20.743,21.558 24,17.16 24,12C24,6.84 20.743,2.442 16.174,0.746Z"/>
+        <path
+            android:fillColor="#ffda44"
+            android:pathData="M5.738,12H6.782V16.174H5.738V12Z"/>
+        <path
+            android:fillColor="#ffda44"
+            android:pathData="M1.564,12H2.608V16.174H1.564V12Z"/>
+        <path
+            android:fillColor="#ffda44"
+            android:pathData="M4.172,14.609C4.749,14.609 5.216,14.142 5.216,13.565C5.216,12.989 4.749,12.522 4.172,12.522C3.596,12.522 3.129,12.989 3.129,13.565C3.129,14.142 3.596,14.609 4.172,14.609Z"/>
+        <path
+            android:fillColor="#ffda44"
+            android:pathData="M4.174,10.435C4.462,10.435 4.696,10.201 4.696,9.913C4.696,9.625 4.462,9.391 4.174,9.391C3.886,9.391 3.652,9.625 3.652,9.913C3.652,10.201 3.886,10.435 4.174,10.435Z"/>
+        <path
+            android:fillColor="#ffda44"
+            android:pathData="M3.129,15.13H5.216V16.174H3.129V15.13Z"/>
+        <path
+            android:fillColor="#ffda44"
+            android:pathData="M3.129,10.957H5.216V12H3.129V10.957Z"/>
+        <path
+            android:fillColor="#ffda44"
+            android:pathData="M4.173,6.261L4.542,7.398H5.738L4.771,8.101L5.14,9.238L4.173,8.535L3.205,9.238L3.575,8.101L2.607,7.398H3.803L4.173,6.261Z"/>
+    </group>
+</vector>
